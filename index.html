@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ride Booking</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="card">
+    <h1>Ride Booking</h1>
+    <p class="muted">Simple Java + JDBC site</p>
+
+    <div id="authBox">
+      <h2>Login / Register</h2>
+      <input id="username" placeholder="username" autocomplete="username">
+      <input id="password" type="password" placeholder="password" autocomplete="current-password">
+      <button id="btnRegister">Register</button>
+      <button id="btnLogin">Login</button>
+      <p id="authMsg" class="msg"></p>
+    </div>
+
+    <div id="bookingBox" style="display:none;">
+      <h2>Create Booking (logged in as <span id="who"></span>)</h2>
+      <input id="loc" placeholder="Location">
+      <input id="car" placeholder="Car model">
+      <select id="driver">
+        <option value="">(Auto assign)</option>
+      </select>
+      <input id="fare" type="number" step="0.01" placeholder="Fare (optional)">
+      <button id="btnBook">Book Ride</button>
+      <button id="btnRefresh">Refresh Bookings</button>
+      <button id="btnLogout" class="danger">Logout</button>
+      <p id="bookMsg" class="msg"></p>
+
+      <h3>My Bookings</h3>
+      <div id="list"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
